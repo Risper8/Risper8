@@ -1,7 +1,7 @@
 # Hi there, I'm Risper Ndirangu! 👋
 
 ## About Me
-I'm an AI/ML Engineer based in Nairobi, Kenya. I’m passionate about creating and developing machine learning and AI systems.
+I am an AI scientist interested in computer vision, multimodal learning, and robot learning. My current work focuses on developing AI systems for complex real-world environments where observations are partial and uncertainty is unavoidable. Due to the proprietary nature of some industry projects, selected work and personal projects are shared here.
 
 ## Programming languages 
 - Python, R, SQL
