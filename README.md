@@ -1,40 +1,56 @@
 # Hi there, I'm Risper Ndirangu! 👋
 
 ## About Me
-I am an AI scientist interested in computer vision, multimodal learning, and robot learning. My current work focuses on developing AI systems for complex real-world environments where observations are partial and uncertainty is unavoidable. Due to the proprietary nature of some industry projects, selected work and personal projects are shared here.
 
-## Programming languages 
-- Python, R, SQL
-  
-## Frameworks & Libraries: 
-TensorFlow, Keras, PyTorch, Scikit-Learn, Hugging Face Transformers
+I build AI systems and am drawn to hard, ambiguous problems in the physical world.
 
-## Tools: 
-Git, Docker, Postman, Jupyter Notebook, Google Colab, VS Code, Chromadb
+My work sits at the intersection of **machine learning**, **computer vision**, and **intelligent systems**, with a focus on how machines learn from noisy, incomplete, and evolving observations to support perception and decision-making in complex environments.
 
-## Projects
-Here are some of my projects:
-1. [AI Agents Projects](https://github.com/Risper8/Agents) -  This is a repository that contains a portfolio of my Agents projects. This includes LLM Agents and RAG. It's a work in progress.
+I am particularly interested in **representation learning**, **embodied AI**, and **robot learning** — exploring how intelligent systems develop meaningful internal representations of the world, learn from experience, and interact effectively with dynamic environments.
 
-2. [Computer Vision Projects](https://github.com/Risper8/Computer-Vision-Projects) - This is a repository that contains a portfolio of my computer vision projects. This includes image classification, image segmentation, and object detection. It's a work in progress.
+## Professional Experience
 
-3. [NLP Projects](https://github.com/Risper8/NLP-Projects) - This is a repository that contains a portfolio of my NLP projects. This includes text generation, Question-Answering, and token classification. It's a work in progress.
-  
-4. [Churn Prediction](https://github.com/Risper8/Churn-Prediction)- Utilized Python and machine learning techniques to predict churn using data from a telecommunication company
-  
-## Education
+I currently work as a **Principal AI Scientist at ACRE Africa**, where I develop AI systems for real-world decision support and computer vision applications.
 
-- Bachelor of Science degree in Statistics and Programming from Kenyatta University 
-  
-- KCB Data Science and AI Training Program -  I completed a 4-month data science and AI program, earning a certificate. The program covered various aspects of artificial intelligence, machine learning, and deep learning.
-  
-- Agentic AI MOOC Fall 2025 by UC Berkeley - I completed a course on Agentic AI, focusing on building autonomous AI agents, tool-using LLM systems, and agent-based architectures for real-world applications.
+Due to the proprietary nature of industry projects, some of my most significant work cannot be publicly shared. This GitHub therefore focuses on personal projects, open-source explorations, paper implementations, and technical experiments.
 
+## Selected Projects & Explorations
+
+### Computer Vision & Representation Learning
+Projects exploring visual learning, image understanding, segmentation, object detection, and representation learning approaches.
+
+### Learning & Decision-Making Systems
+Experiments with machine learning approaches for learning from complex data, handling uncertainty, and supporting intelligent decision-making.
+
+### Natural Language Processing
+Projects involving transformer-based NLP, text generation, question answering, and token classification.
+
+## Education & Selected Training
+
+- **B.Sc. in Statistics and Programming** — Kenyatta University
+
+- **Machine Learning Summer School** — Cohere Labs
+
+- **Agentic AI MOOC (Fall 2025)** — University of California, Berkeley  
+  *(Autonomous agents, tool-using systems, and agent architectures)*
+
+- **Probability for AI** — Stanford University Code in Place
+
+- **Data Science and AI Training Program** — KCB Foundation
+
+---
+
+## Current Interests
+
+- Embodied AI
+- Robot Learning
+- Representation Learning
+- Computer Vision
+- AI Systems for Physical-World Understanding
+- Learning under Uncertainty
 
 ## Get In Touch
-📧 Email: [risperndirangu7@gmail.com](mailto:risperndirangu7@gmail.com)
 
-🔗 LinkedIn: [https://www.linkedin.com/in/risper-ndirangu/](https://www.linkedin.com/in/risper-ndirangu/)
+📧 Email: risperndirangu7@gmail.com
 
-
-
+🔗 LinkedIn: https://www.linkedin.com/in/risper-ndirangu/
